@@ -4,11 +4,12 @@
 
 Cyber Infrastructure & Technology — baza wiedzy Blue Team: ochrona endpointów, deception, DLP, mail security, SIEM/SOAR, IoT/ICS, bezpieczeństwo fizyczne oraz architektura sieci. Definicje, konfiguracje, procedury laboratoryjne i analiza wyników.
 
-## Nawigacja
 
 - [Learning Path](LEARNING-PATH.md)
-  
-## Knowledge Base 
+
+- [Final Project](docs/projects/cit-final-project.md) 
+
+### Knowledge Base 
 
 1. [Endpoint Security](docs/01-endpoint-security/index.md)
 2. [Honeypots & Deception](docs/02-honeypots/index.md)
@@ -21,7 +22,35 @@ Cyber Infrastructure & Technology — baza wiedzy Blue Team: ochrona endpointów
 9. [Physical Security](docs/09-physical-security/index.md)
 10. [Secure Network Architecture](docs/10-secure-network-architecture/index.md)
 
-## [Laboratoria](docs/labs/index.md)
+- [Laboratoria](docs/labs/index.md)
+
+
+### Reference
+
+- [Command Reference](docs/reference/commands.md)
+- [Glossary](docs/reference/glossary.md)
+- [Protocols & Ports](docs/reference/protocols-ports.md)
+- [Tools & Software](docs/reference/tools.md)
+- [Resources](docs/reference/resources.md)
+
+
+
+### Programy, narzędzia i platformy
+
+| Obszar | Programy, platformy i narzędzia |
+|---|---|
+| Endpoint Security | Windows 7/10, Windows Defender, Group Policy Editor (gpedit.msc), PowerShell, CMD, Task Scheduler (schtasks), Chrome, WinRAR, HxD, ClamAV (clamscan, clamd, clamdscan, freshclam, sigtool, clamconf), YARA, EICAR, VirusTotal, Symantec Endpoint Protection, Check Point Endpoint Security, Kaspersky Endpoint Security, McAfee Endpoint Protection, ESET |
+| Deception | Modern Honey Network (MHN), Dionaea, HoneyDrive, Valhala Honeypot, Kippo, Attivo Network, TrapX, Acalvio, curl, wget, Nmap |
+| DLP | OpenDLP, WinSCP, Notepad, Regex101, PowerGREP, grep, Base64 Encode/Decode, Internet Explorer, Ubuntu |
+| Mail / DNS | nslookup, Telnet Client, netcat, Gmail, Outlook, Mozilla Thunderbird, Sendmail, Microsoft Exchange, Dovecot, Postfix, MXToolbox, emkei.cz (historyczne narzędzie demonstracyjne) |
+| SIEM / monitoring | pfSense, Snort, Emerging Threats, Splunk Enterprise, Splunk Universal Forwarder, IBM QRadar, ArcSight, AlienVault, Windows Event Viewer, macOS Console, Apache2, SPL, syslog, NTP, Firefox, TDX Arena |
+| SOAR | Cortex XSOAR (Demisto), Demisto Add-on for Splunk, Demisto App for Splunk, Docker, Elasticsearch, Jira, Microsoft Sentinel, KQL, Active Directory |
+| IoT / ICS | Shodan, QEMU, qemu-system-arm, qemu-system-mips, qemu-system-ppc, qemu-user, qemu-user-static, qemu-utils, Binwalk, dd, hexdump, strings, OpenWrt, PLC, RTU, HMI, SCADA, DCS |
+| Projekt i infrastruktura | Oracle VM VirtualBox, Guest Additions, diagrams.net / Draw.io, Ubuntu, Windows, Chrome, Firefox |
+| Dodatkowe narzędzia i sprzęt | Flipper Zero, Flipper Zero IR blaster, PortaPow USB data blocker, kamery CCTV, RFID, kontrola biometryczna, zamki, wytrychy (temat ochrony fizycznej), Zoom, Hackcampus, CYWAR |
+
+
+### [Laboratoria](docs/labs/index.md)
 
 - [CIT-01-LS1 — Bypassing an Antivirus Application — test EICAR](docs/labs/cit-01-ls1.md)
 - [CIT-01-LS2 — ClamAV Portable Installation](docs/labs/cit-01-ls2.md)
@@ -64,29 +93,6 @@ Cyber Infrastructure & Technology — baza wiedzy Blue Team: ochrona endpointów
 - [CIT-07-L4 — Creating a Playbook (uzupełnienie)](docs/labs/cit-07-l4-playbook.md)
 CIT-04-L4 (Email Headers) jest częścią CIT-04-LS3.
 
-## Final Project
 
-[Final Project](docs/projects/cit-final-project.md)
 
-## Reference
-
-- [Command Reference](docs/reference/commands.md)
-- [Glossary](docs/reference/glossary.md)
-- [Protocols & Ports](docs/reference/protocols-ports.md)
-- [Tools & Software](docs/reference/tools.md)
-- [Resources](docs/reference/resources.md)
-
-## Programy, narzędzia i platformy
-
-| Obszar | Programy, platformy i narzędzia |
-|---|---|
-| Endpoint Security | Windows 7/10, Windows Defender, Group Policy Editor (gpedit.msc), PowerShell, CMD, Task Scheduler (schtasks), Chrome, WinRAR, Notepad++, HxD, ClamAV (clamscan, clamd, clamdscan, freshclam, sigtool, clamconf), YARA, EICAR, VirusTotal, Symantec Endpoint Protection, Check Point Endpoint Security, Kaspersky Endpoint Security, McAfee Endpoint Protection, ESET |
-| Deception | Modern Honey Network (MHN), Dionaea, HoneyDrive, Valhala Honeypot, Kippo, Attivo Network, TrapX, Acalvio, curl, wget, Nmap |
-| DLP | OpenDLP, WinSCP, Notepad, Regex101, PowerGREP, grep, Base64 Encode/Decode, Internet Explorer, Ubuntu |
-| Mail / DNS | nslookup, Telnet Client, netcat, Gmail, Outlook, Mozilla Thunderbird, Sendmail, Microsoft Exchange, Dovecot, Postfix, MXToolbox, emkei.cz (historyczne narzędzie demonstracyjne) |
-| SIEM / monitoring | pfSense, Snort, Emerging Threats, Splunk Enterprise, Splunk Universal Forwarder, IBM QRadar, ArcSight, AlienVault, Windows Event Viewer, macOS Console, Apache2, SPL, syslog, NTP, Firefox, TDX Arena |
-| SOAR | Cortex XSOAR (Demisto), Demisto Add-on for Splunk, Demisto App for Splunk, Docker, Elasticsearch, Jira, Microsoft Sentinel, KQL, Active Directory |
-| IoT / ICS | Shodan, QEMU, qemu-system-arm, qemu-system-mips, qemu-system-ppc, qemu-user, qemu-user-static, qemu-utils, Binwalk, dd, hexdump, strings, OpenWrt, PLC, RTU, HMI, SCADA, DCS |
-| Projekt i infrastruktura | Oracle VM VirtualBox, Guest Additions, diagrams.net / Draw.io, Ubuntu, Windows, Chrome, Firefox |
-| Dodatkowe narzędzia i sprzęt | Flipper Zero, Flipper Zero IR blaster, PortaPow USB data blocker, kamery CCTV, RFID, kontrola biometryczna, zamki, wytrychy (temat ochrony fizycznej), Zoom, Hackcampus, CYWAR |
 
