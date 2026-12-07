@@ -1,9 +1,6 @@
 # Cyber Infrastructure & Technology
 
-![Blue Team](https://img.shields.io/badge/Blue_Team-2563EB?style=flat-square) ![Knowledge Base](https://img.shields.io/badge/Knowledge_Base-Markdown-64748b?style=flat-square)
-
 Cyber Infrastructure & Technology — baza wiedzy Blue Team: ochrona endpointów, deception, DLP, mail security, SIEM/SOAR, IoT/ICS, bezpieczeństwo fizyczne oraz architektura sieci. Definicje, konfiguracje, procedury laboratoryjne i analiza wyników.
-
 
 - [Learning Path](LEARNING-PATH.md)
 
