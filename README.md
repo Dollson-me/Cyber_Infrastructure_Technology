@@ -4,7 +4,7 @@ Baza wiedzy Blue Team: ochrona endpointów, deception, DLP, mail security, SIEM/
 
 - [Learning Path](LEARNING-PATH.md)
 
-- [Final Project](docs/projects/cit-final-project.md) 
+- [Final Project](docs/projects) 
 
 ### Knowledge Base 
 
